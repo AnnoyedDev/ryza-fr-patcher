@@ -1,0 +1,21 @@
+[package]
+name = "patcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Installs / removes the French language for Atelier Ryza 1 DX"
+
+[[bin]]
+name = "ryzafr-pack"
+path = "src/bin/pack.rs"
+
+[dependencies]
+gust = { path = "../gust" }
+sha2 = "0.11"
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+rfd = "0.18"
+zstd = { version = "0.14", features = ["zstdmt"] }
+blake3 = "1"
+ed25519-dalek = "3"
+getrandom = "0.4"
+serde_json = "1"
